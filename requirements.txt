@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+keras==3.13.2
+tensorflow-cpu
